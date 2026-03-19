@@ -2,9 +2,9 @@ import React from 'react'
 import { StyleSheet, Text, View } from 'react-native'
 
 interface TipoMetodos{
-    nombre:String ;
-    bio:String ;
-    estudios:String;
+    nombre:String 
+    bio:String 
+    estudios:String
 }
 function Metodos({nombre ,  estudios , bio}:TipoMetodos ) {
   return (
